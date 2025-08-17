@@ -45,8 +45,8 @@ document.addEventListener("click", e => {
     const clickX = e.clientX;
     const clickY = e.clientY;
 
-    x = clickX - movableObjectWidth;
-    y = clickY - movableObjectHeight;
+    x = clickX - movableObjectWidth / 2;
+    y = clickY - movableObjectHeight / 2;
 
     x = Math.max(0, Math.min(x, maxX))
     y = Math.max(0, Math.min(y, maxY))
